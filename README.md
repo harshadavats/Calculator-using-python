@@ -1,6 +1,6 @@
 # 🧮 Python Calculator
 
-A simple and interactive GUI-based calculator developed using **Python and Tkinter**. It provides a user-friendly interface to perform basic arithmetic operations along with additional mathematical functions.
+A simple and interactive GUI-based calculator developed using **Python and Tkinter**. This application provides a user-friendly interface to perform basic arithmetic operations and additional mathematical calculations.
 
 ## ✨ Features
 
@@ -11,24 +11,24 @@ A simple and interactive GUI-based calculator developed using **Python and Tkint
 - √ Square Root
 - % Percentage Calculation
 - +/- Positive and Negative Conversion
-- . Decimal Number Support
-- AC Clear All Function
+- Decimal Number Support
+- AC (All Clear) Function
 - Division-by-zero error handling
 - Interactive graphical user interface (GUI)
 
 ## 🛠️ Technologies Used
 
 - **Python 3** – Core programming language.
-- **Tkinter** – Used to create the graphical user interface.
-- **Math Module** – Used for square root calculations.
+- **Tkinter** – For creating the graphical user interface.
+- **Math Module** – For square root calculations.
 
 ## 📸 Project Preview
 
-![Calculator Preview](calculator-preview.png)
+![Python Calculator Preview](calculator-preview.png.jpeg)
 
-## 🚀 Getting Started
+## 🚀 How to Run
 
-Follow these steps to run the calculator on your computer.
+Follow these steps to run the project on your computer.
 
 ### 1. Clone the Repository
 
@@ -36,19 +36,19 @@ Follow these steps to run the calculator on your computer.
 git clone https://github.com/harshadavats/Calculator-using-python.git
 ```
 
-### 2. Navigate to the Project Folder
+### 2. Open the Project Folder
 
 ```bash
 cd Calculator-using-python
 ```
 
-### 3. Run the Application
+### 3. Run the Calculator
 
 ```bash
 python Calculator.py
 ```
 
-**Note:** Make sure Python 3 is installed on your system. Tkinter is included with most standard Python installations.
+**Prerequisite:** Make sure Python 3 is installed on your computer. Tkinter is included with most standard Python installations.
 
 ## 📂 Project Structure
 
@@ -56,19 +56,20 @@ python Calculator.py
 Calculator-using-python/
 │
 ├── Calculator.py
-├── calculator-preview.png
+├── calculator-preview.png.jpeg
 └── README.md
 ```
 
 ## 🎯 Learning Outcomes
 
-Through this project, I practised:
+Through this project, I gained practical experience in:
 
 - Python programming fundamentals.
 - Functions and conditional statements.
 - Event handling using Tkinter.
-- GUI development.
-- Mathematical operations and error handling.
+- Graphical User Interface (GUI) development.
+- Implementing mathematical operations.
+- Basic error handling.
 
 ## 👩‍💻 Author
 
@@ -78,6 +79,6 @@ GitHub: [@harshadavats](https://github.com/harshadavats)
 
 ---
 
-⭐ If you find this project interesting, feel free to star the repository!
+⭐ If you find this project useful, consider giving this repository a star!
 
 **Thank you for visiting!**
