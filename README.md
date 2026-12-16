@@ -71,9 +71,6 @@ Through this project, I gained practical experience in:
 - Implementing mathematical operations.
 - Basic error handling.
 
-## 👩‍💻 Author
-
-**Harshada Vats**
 
 GitHub: [@harshadavats](https://github.com/harshadavats)
 
